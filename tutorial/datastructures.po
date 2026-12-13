@@ -6,10 +6,10 @@ msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-08 02:56-0700\n"
-"PO-Revision-Date: 2018-07-02 23:04+0200\n"
-"Last-Translator: Julien Palard <julien@palard.fr>\n"
+"PO-Revision-Date: 2026-12-14 00:43+0400\n"
+"Last-Translator: Muhannd Ibrahim\n"
 "Language: ar\n"
-"Language-Team: FRENCH <traductions@lists.afpy.org>\n"
+"Language-Team: Arabic\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -18,33 +18,39 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:5
 msgid "Data Structures"
-msgstr ""
+msgstr "هياكل البيانات"
 
 #: ../../tutorial/datastructures.rst:7
 msgid ""
 "This chapter describes some things you've learned about already in more "
 "detail, and adds some new things as well."
 msgstr ""
+"نتناول في هذا الفصل بعض ما سبق أن تعلّمته بمزيد من التفصيل، ونتعرّف أيضًا "
+"إلى موضوعات جديدة."
 
 #: ../../tutorial/datastructures.rst:13
 msgid "More on Lists"
-msgstr ""
+msgstr "المزيد عن القوائم"
 
 #: ../../tutorial/datastructures.rst:15
 msgid ""
 "The :ref:`list <typesseq-list>` data type has some more methods. Here are"
 " all of the methods of list objects:"
 msgstr ""
+"سبق أن استخدمنا بعض دوال الأعضاء في :ref:`القوائم <typesseq-list>`. وفيما "
+"يلي جميع دوال الأعضاء التي توفّرها القوائم:"
 
 #: ../../tutorial/datastructures.rst:21
 msgid "Add an item to the end of the list.  Similar to ``a[len(a):] = [x]``."
-msgstr ""
+msgstr "تُضيف عنصرًا إلى نهاية القائمة. ويشبه ذلك كتابة ``a[len(a):] = [x]``."
 
 #: ../../tutorial/datastructures.rst:27
 msgid ""
 "Extend the list by appending all the items from the iterable.  Similar to"
 " ``a[len(a):] = iterable``."
 msgstr ""
+"تُضيف إلى نهاية القائمة جميع عناصر الكائن القابل للتكرار عليه. ويشبه ذلك "
+"كتابة ``a[len(a):] = iterable``."
 
 #: ../../tutorial/datastructures.rst:34
 msgid ""
@@ -53,12 +59,17 @@ msgid ""
 "front of the list, and ``a.insert(len(a), x)`` is equivalent to "
 "``a.append(x)``."
 msgstr ""
+"تُدرج عنصرًا في موضع تختاره. تحدّد الوسيطة الأولى فهرس العنصر الذي سيُدرج "
+"العنصر الجديد قبله. فمثلًا، يضع ``a.insert(0, x)`` العنصر في أول القائمة، "
+"أما ``a.insert(len(a), x)`` فيضعه في آخرها، تمامًا مثل ``a.append(x)``."
 
 #: ../../tutorial/datastructures.rst:42
 msgid ""
 "Remove the first item from the list whose value is equal to *value*.  It "
 "raises a :exc:`ValueError` if there is no such item."
 msgstr ""
+"تحذف أول عنصر في القائمة تساوي قيمته *value*. فإن لم تجد عنصرًا بهذه القيمة،"
+" أطلقت الاستثناء :exc:`ValueError`."
 
 #: ../../tutorial/datastructures.rst:49
 msgid ""
@@ -67,16 +78,21 @@ msgid ""
 "list. It raises an :exc:`IndexError` if the list is empty or the index is"
 " outside the list range."
 msgstr ""
+"تحذف العنصر الذي تحدّد فهرسه وتُرجع قيمته. وإذا استدعيت ``a.pop()`` من دون "
+"فهرس، حذفت آخر عنصر وأرجعت قيمته. وإذا كانت القائمة فارغة أو كان الفهرس خارج"
+" حدودها، أطلقت الاستثناء :exc:`IndexError`."
 
 #: ../../tutorial/datastructures.rst:58
 msgid "Remove all items from the list.  Similar to ``del a[:]``."
-msgstr ""
+msgstr "تُفرغ القائمة من جميع عناصرها. ويشبه ذلك كتابة ``del a[:]``."
 
 #: ../../tutorial/datastructures.rst:64
 msgid ""
 "Return zero-based index of the first occurrence of *value* in the list. "
 "Raises a :exc:`ValueError` if there is no such item."
 msgstr ""
+"تُرجع فهرس أول عنصر تساوي قيمته *value*، ويبدأ العدّ من الصفر. فإن لم تجد "
+"عنصرًا بهذه القيمة، أطلقت الاستثناء :exc:`ValueError`."
 
 #: ../../tutorial/datastructures.rst:67
 msgid ""
@@ -85,28 +101,33 @@ msgid ""
 "the list.  The returned index is computed relative to the beginning of "
 "the full sequence rather than the *start* argument."
 msgstr ""
+"يمكنك حصر البحث في جزء من القائمة بتحديد الوسيطتين الاختياريتين *start* و "
+"*end* كما تفعل عند تحديد شريحة. وحتى حين تحصر البحث في شريحة، يُحسب الفهرس "
+"من بداية القائمة، لا من الموضع الذي حدّدته في *start*."
 
 #: ../../tutorial/datastructures.rst:76
 msgid "Return the number of times *value* appears in the list."
-msgstr ""
+msgstr "تُرجع عدد مرات ظهور القيمة *value* في القائمة."
 
 #: ../../tutorial/datastructures.rst:82
 msgid ""
 "Sort the items of the list in place (the arguments can be used for sort "
 "customization, see :func:`sorted` for their explanation)."
 msgstr ""
+"تفرز عناصر القائمة نفسها. ويمكنك اختيار طريقة الفرز بتمرير وسائط إضافية. تجد"
+" شرح هذه الوسائط في توثيق :func:`sorted`."
 
 #: ../../tutorial/datastructures.rst:89
 msgid "Reverse the elements of the list in place."
-msgstr ""
+msgstr "تعكس ترتيب العناصر في القائمة نفسها."
 
 #: ../../tutorial/datastructures.rst:95
 msgid "Return a shallow copy of the list.  Similar to ``a[:]``."
-msgstr ""
+msgstr "تُرجع نسخة سطحية من القائمة، كما لو كتبت ``a[:]``."
 
 #: ../../tutorial/datastructures.rst:98
 msgid "An example that uses most of the list methods::"
-msgstr ""
+msgstr "لنجرّب معظم دوال الأعضاء هذه على قائمة من الفواكه::"
 
 #: ../../tutorial/datastructures.rst:100
 msgid ""
@@ -142,6 +163,10 @@ msgid ""
 "return the default ``None``. [#]_  This is a design principle for all "
 "mutable data structures in Python."
 msgstr ""
+"هل لاحظت أن المفسّر لم يعرض شيئًا بعد استدعاء ``insert`` أو ``remove`` أو "
+"``sort``؟ تكتفي دوال الأعضاء هذه بتعديل القائمة وتُرجع القيمة الافتراضية "
+"``None``. [#]_ وتتّبع بايثون هذا المبدأ في تصميم جميع هياكل البيانات القابلة"
+" للتغيير."
 
 #: ../../tutorial/datastructures.rst:126
 msgid ""
@@ -152,10 +177,14 @@ msgid ""
 "ordering relation.  For example, ``3+4j < 5+7j`` isn't a valid "
 "comparison."
 msgstr ""
+"وقد تتساءل إن كان بإمكانك فرز أيّ قائمة. خذ مثلًا القائمة ``[None, 'hello', "
+"10]``. يتعذّر فرزها لأن بايثون لا تستطيع ترتيب عدد صحيح بالنسبة إلى سلسلة "
+"نصية، ولا ترتيب ``None`` بالنسبة إلى قيم الأنواع الأخرى. بل إن بعض الأنواع "
+"لا يعرّف ترتيبًا بين قيمه أصلًا، فلا تصحّ مثلًا المقارنة ``3+4j < 5+7j``."
 
 #: ../../tutorial/datastructures.rst:137
 msgid "Using Lists as Stacks"
-msgstr ""
+msgstr "استخدام القائمة كمكدّس"
 
 #: ../../tutorial/datastructures.rst:139
 msgid ""
@@ -165,6 +194,10 @@ msgid ""
 ":meth:`~list.append`.  To retrieve an item from the top of the stack, use"
 " :meth:`~list.pop` without an explicit index.  For example::"
 msgstr ""
+"في المكدّس، آخر عنصر تضيفه هو أول عنصر تستخرجه. وتتيح لك دوال الأعضاء في "
+"القائمة تطبيق هذه القاعدة بسهولة. استخدم :meth:`~list.append` لإضافة عنصر "
+"إلى قمّة المكدّس، واستدعِ :meth:`~list.pop` من دون فهرس لاستخراج العنصر "
+"الموجود في القمّة. مثلًا::"
 
 #: ../../tutorial/datastructures.rst:144
 msgid ""
@@ -187,7 +220,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:164
 msgid "Using Lists as Queues"
-msgstr ""
+msgstr "استخدام القائمة كطابور"
 
 #: ../../tutorial/datastructures.rst:166
 msgid ""
@@ -198,12 +231,19 @@ msgid ""
 "list is slow (because all of the other elements have to be shifted by "
 "one).  See :ref:`time-complexity` for more information."
 msgstr ""
+"يمكنك استخدام القائمة كطابور أيضًا. في الطابور، أول عنصر تضيفه هو أول عنصر "
+"تستخرجه. لكن القوائم لا تناسب هذه المهمة كثيرًا. فإضافة عنصر إلى نهاية "
+"القائمة أو استخراجه منها عملية سريعة، أما إدراج عنصر في بدايتها أو استخراج "
+"أول عنصر منها فيستغرق وقتًا أطول لأن سائر العناصر تتحرّك موضعًا واحدًا. "
+"للتفاصيل، انظر :ref:`time-complexity`."
 
 #: ../../tutorial/datastructures.rst:173
 msgid ""
 "To implement a queue, use :class:`collections.deque` which was designed "
 "to have fast appends and pops from both ends.  For example::"
 msgstr ""
+"لإنشاء طابور، استخدم :class:`collections.deque`، فهو يتيح لك إضافة العناصر "
+"واستخراجها بسرعة من أيٍّ من الطرفين. مثلًا::"
 
 #: ../../tutorial/datastructures.rst:176
 msgid ""
@@ -222,7 +262,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:191
 msgid "List Comprehensions"
-msgstr ""
+msgstr "تعبيرات بناء القوائم"
 
 #: ../../tutorial/datastructures.rst:193
 msgid ""
@@ -232,10 +272,13 @@ msgid ""
 "or to create a subsequence of those elements that satisfy a certain "
 "condition."
 msgstr ""
+"تتيح لك تعبيرات بناء القوائم إنشاء قائمة جديدة بصيغة موجزة. يمكنك مثلًا "
+"إجراء عملية على كل عنصر من تسلسل أو كائن آخر قابل للتكرار عليه، وجمع النتائج"
+" في قائمة. ويمكنك أيضًا اختيار العناصر التي تستوفي شرطًا معيّنًا دون سواها."
 
 #: ../../tutorial/datastructures.rst:198
 msgid "For example, assume we want to create a list of squares, like::"
-msgstr ""
+msgstr "لننشئ مثلًا قائمة بمربّعات الأعداد::"
 
 #: ../../tutorial/datastructures.rst:200
 msgid ""
@@ -253,6 +296,9 @@ msgid ""
 "exists after the loop completes.  We can calculate the list of squares "
 "without any side effects using::"
 msgstr ""
+"لاحظ أن المتغيّر ``x`` يظلّ موجودًا بعد انتهاء الحلقة. فالحلقة تُنشئه إن لم "
+"يكن موجودًا، وتُغيّر قيمته إن كان موجودًا من قبل. ويمكننا حساب المربّعات من "
+"دون هذا الأثر الجانبي هكذا::"
 
 #: ../../tutorial/datastructures.rst:211
 msgid "squares = list(map(lambda x: x**2, range(10)))"
@@ -260,7 +306,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:213
 msgid "or, equivalently::"
-msgstr ""
+msgstr "أو بهذه الصيغة المكافئة::"
 
 #: ../../tutorial/datastructures.rst:215
 msgid "squares = [x**2 for x in range(10)]"
@@ -268,7 +314,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:217
 msgid "which is more concise and readable."
-msgstr ""
+msgstr "والصيغة الأخيرة أوجز وأسهل قراءةً."
 
 #: ../../tutorial/datastructures.rst:219
 msgid ""
@@ -279,6 +325,11 @@ msgid ""
 ":keyword:`!if` clauses which follow it. For example, this listcomp "
 "combines the elements of two lists if they are not equal::"
 msgstr ""
+"ضع بين قوسين مربّعين تعبيرًا تليه جملة :keyword:`!for`. ويمكنك أن تضيف "
+"بعدهما جملًا أخرى من نوع :keyword:`!for` أو :keyword:`!if`. تُقيّم بايثون "
+"التعبير الأول وفقًا لما يليه من جمل :keyword:`!for` و :keyword:`!if`، وتجمع "
+"النتائج في قائمة جديدة. في المثال التالي نأخذ عنصرًا من كل قائمة ونكوّن "
+"منهما زوجًا إذا اختلفت قيمتاهما::"
 
 #: ../../tutorial/datastructures.rst:226
 msgid ""
@@ -288,7 +339,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:229
 msgid "and it's equivalent to::"
-msgstr ""
+msgstr "ويمكننا كتابة المثال نفسه باستخدام حلقات عادية::"
 
 #: ../../tutorial/datastructures.rst:231
 msgid ""
@@ -307,12 +358,16 @@ msgid ""
 "Note how the order of the :keyword:`for` and :keyword:`if` statements is "
 "the same in both these snippets."
 msgstr ""
+"لاحظ أن عبارتي :keyword:`for` و :keyword:`if` تردان بالترتيب نفسه في "
+"المثالين."
 
 #: ../../tutorial/datastructures.rst:243
 msgid ""
 "If the expression is a tuple (e.g. the ``(x, y)`` in the previous "
 "example), it must be parenthesized. ::"
 msgstr ""
+"إذا كان التعبير الأول صفًّا، مثل ``(x, y)`` في المثال السابق، فلا بدّ من "
+"وضعه بين قوسين هلاليين::"
 
 #: ../../tutorial/datastructures.rst:246
 msgid ""
@@ -347,7 +402,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:274
 msgid "List comprehensions can contain complex expressions and nested functions::"
-msgstr ""
+msgstr "ويمكن أن تستخدم في بناء القائمة تعبيرات معقّدة ودوال متداخلة::"
 
 #: ../../tutorial/datastructures.rst:276
 msgid ""
@@ -358,19 +413,23 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:281
 msgid "Nested List Comprehensions"
-msgstr ""
+msgstr "تداخل تعبيرات بناء القوائم"
 
 #: ../../tutorial/datastructures.rst:283
 msgid ""
 "The initial expression in a list comprehension can be any arbitrary "
 "expression, including another list comprehension."
 msgstr ""
+"يمكنك أن تبدأ تعبير بناء القائمة بأيّ تعبير تختاره، حتى لو كان تعبيرًا يبني "
+"قائمة أخرى."
 
 #: ../../tutorial/datastructures.rst:286
 msgid ""
 "Consider the following example of a 3x4 matrix implemented as a list of 3"
 " lists of length 4::"
 msgstr ""
+"لنأخذ مصفوفة من ثلاثة صفوف وأربعة أعمدة. نمثّلها بقائمة تضمّ ثلاث قوائم، في "
+"كلّ منها أربعة عناصر::"
 
 #: ../../tutorial/datastructures.rst:289
 msgid ""
@@ -383,7 +442,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:295
 msgid "The following list comprehension will transpose rows and columns::"
-msgstr ""
+msgstr "يحوّل التعبير التالي صفوف المصفوفة إلى أعمدة وأعمدتها إلى صفوف::"
 
 #: ../../tutorial/datastructures.rst:297
 msgid ""
@@ -397,6 +456,9 @@ msgid ""
 "evaluated in the context of the :keyword:`for` that follows it, so this "
 "example is equivalent to::"
 msgstr ""
+"رأينا في القسم السابق أن جملة :keyword:`for` تحدّد القيم التي يُقيَّم عندها "
+"التعبير السابق لها. وينطبق ذلك هنا على تعبير بناء القائمة الداخلي، لذا "
+"يمكننا كتابة المثال هكذا::"
 
 #: ../../tutorial/datastructures.rst:304
 msgid ""
@@ -411,6 +473,7 @@ msgstr ""
 #: ../../tutorial/datastructures.rst:311
 msgid "which, in turn, is the same as::"
 msgstr ""
+"وإذا كتبنا التعبير الداخلي أيضًا على هيئة حلقة، حصلنا على النتيجة نفسها::"
 
 #: ../../tutorial/datastructures.rst:313
 msgid ""
@@ -432,6 +495,8 @@ msgid ""
 "statements. The :func:`zip` function would do a great job for this use "
 "case::"
 msgstr ""
+"في التطبيق العملي، يُفضّل استخدام الدوال المبنية داخليًا متى أغنتك عن تعقيد "
+"الحلقات والشروط. والدالة :func:`zip` مناسبة تمامًا لمثالنا::"
 
 #: ../../tutorial/datastructures.rst:327
 msgid ""
@@ -444,10 +509,11 @@ msgid ""
 "See :ref:`tut-unpacking-arguments` for details on the asterisk in this "
 "line."
 msgstr ""
+"لمعرفة ما تفعله النجمة في السطر السابق، راجع :ref:`tut-unpacking-arguments`."
 
 #: ../../tutorial/datastructures.rst:333
 msgid "Unpacking in Lists and List Comprehensions"
-msgstr ""
+msgstr "فكّ الحزم في القوائم وتعبيرات بنائها"
 
 #: ../../tutorial/datastructures.rst:335
 msgid ""
@@ -459,6 +525,10 @@ msgid ""
 "result of that expression, adding each of its elements to the list we're "
 "creating::"
 msgstr ""
+"رأينا في قسم :ref:`tut-unpacking-arguments` كيف نستخدم ``*`` لفكّ حزمة عناصر"
+" كائن قابل للتكرار عليه، بحيث نمرّر كل عنصر إلى الدالة على حدة. ويمكننا فعل "
+"الشيء نفسه عند إنشاء قائمة. فإذا وضعنا ``*`` قبل تعبير، أضفنا كل عنصر من "
+"عناصر النتيجة إلى القائمة على حدة::"
 
 #: ../../tutorial/datastructures.rst:342
 msgid ""
@@ -473,6 +543,8 @@ msgid ""
 "iterable object; trying to unpack a non-iterable object will raise an "
 "exception::"
 msgstr ""
+"يشترط هنا أن تكون نتيجة التعبير الذي يلي ``*`` كائنًا قابلًا للتكرار عليه. "
+"فإذا حاولت مثلًا فكّ حزمة عدد صحيح، أطلقت بايثون استثناءً::"
 
 #: ../../tutorial/datastructures.rst:349
 msgid ""
@@ -490,6 +562,8 @@ msgid ""
 "new list representing the concatenation of an arbitrary number of "
 "iterables::"
 msgstr ""
+"ويمكنك فكّ الحزم داخل تعبير بناء القائمة أيضًا. بهذه الطريقة، تستطيع دمج "
+"عناصر أيّ عدد من الكائنات التي يمكن التكرار عليها في قائمة واحدة::"
 
 #: ../../tutorial/datastructures.rst:359
 msgid ""
@@ -503,6 +577,8 @@ msgid ""
 "Note that the effect is that each element from ``x`` is unpacked.  This "
 "works for arbitrary iterable objects, not just lists::"
 msgstr ""
+"لاحظ أننا فككنا حزمة كل عنصر من عناصر ``x`` على حدة. ولا يشترط أن تكون هذه "
+"العناصر قوائم، بل يكفي أن يكون كلّ منها قابلًا للتكرار عليه::"
 
 #: ../../tutorial/datastructures.rst:366
 #, python-brace-format
@@ -517,10 +593,11 @@ msgid ""
 "But if the objects in ``x`` are not iterable, this expression would again"
 " raise an exception."
 msgstr ""
+"فإذا تعذّر التكرار على أحد عناصر ``x``، أطلقت بايثون استثناءً هنا أيضًا."
 
 #: ../../tutorial/datastructures.rst:376
 msgid "The :keyword:`!del` statement"
-msgstr ""
+msgstr "عبارة :keyword:`!del`"
 
 #: ../../tutorial/datastructures.rst:378
 msgid ""
@@ -531,6 +608,11 @@ msgid ""
 "entire list (which we did earlier by assignment of an empty list to the "
 "slice).  For example::"
 msgstr ""
+"إذا عرفت فهرس العنصر الذي تريد حذفه، فاستخدم عبارة :keyword:`del` من دون أن "
+"تحتاج إلى معرفة قيمته. ولا تُرجع هذه العبارة العنصر المحذوف كما تفعل دالة "
+"العضو :meth:`~list.pop`. ويمكنك أيضًا استخدام :keyword:`!del` لحذف شريحة من "
+"القائمة أو لإفراغ القائمة بأكملها. وقد سبق أن أفرغنا قائمة بإسناد قائمة "
+"فارغة إلى شريحة تشمل جميع عناصرها. مثلًا::"
 
 #: ../../tutorial/datastructures.rst:384
 msgid ""
@@ -548,7 +630,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:395
 msgid ":keyword:`del` can also be used to delete entire variables::"
-msgstr ""
+msgstr "ويمكنك استخدام :keyword:`del` لحذف المتغيّر نفسه::"
 
 #: ../../tutorial/datastructures.rst:397
 msgid ">>> del a"
@@ -560,10 +642,12 @@ msgid ""
 "value is assigned to it).  We'll find other uses for :keyword:`del` "
 "later."
 msgstr ""
+"إذا حاولت استخدام الاسم ``a`` بعد حذفه، فستحصل على خطأ ما لم تُسنِد إليه "
+"قيمة جديدة. وسنتعرّف لاحقًا إلى استخدامات أخرى لعبارة :keyword:`del`."
 
 #: ../../tutorial/datastructures.rst:406
 msgid "Tuples and Sequences"
-msgstr ""
+msgstr "الصفوف والتسلسلات"
 
 #: ../../tutorial/datastructures.rst:408
 msgid ""
@@ -573,10 +657,14 @@ msgid ""
 "other sequence data types may be added.  There is also another standard "
 "sequence data type: the *tuple*."
 msgstr ""
+"رأينا أن القوائم والسلاسل النصية تتشابه في جوانب كثيرة. فمن الممكن مثلًا "
+"الوصول إلى عنصر بفهرسه أو استخراج شريحة من كلٍّ منهما. والقوائم والسلاسل "
+"النصية مثالان على *التسلسلات* (انظر :ref:`typesseq`). وقد تظهر أنواع أخرى من"
+" التسلسلات مع تطوّر بايثون. وسنتعرّف الآن إلى نوع قياسي آخر هو *الصفّ*."
 
 #: ../../tutorial/datastructures.rst:414
 msgid "A tuple consists of a number of values separated by commas, for instance::"
-msgstr ""
+msgstr "لإنشاء صفّ، اكتب مجموعة من القيم وافصل بينها بفواصل. مثلًا::"
 
 #: ../../tutorial/datastructures.rst:416
 msgid ""
@@ -613,6 +701,11 @@ msgid ""
 "possible to assign to the individual items of a tuple, however it is "
 "possible to create tuples which contain mutable objects, such as lists."
 msgstr ""
+"يعرض المفسّر كل صفّ بين قوسين هلاليين حتى يتّضح أين يبدأ كل صفّ وأين ينتهي "
+"إذا تداخلت الصفوف. أما عند كتابة الصفّ، فيمكنك أحيانًا الاستغناء عن القوسين،"
+" وإن كنت ستحتاج إليهما غالبًا حين يكون الصفّ جزءًا من تعبير أكبر. ولا يمكنك "
+"إسناد قيمة جديدة إلى أحد عناصر الصفّ، لكن يمكنك أن تضع فيه كائنات قابلة "
+"للتغيير، مثل القوائم."
 
 #: ../../tutorial/datastructures.rst:446
 msgid ""
@@ -624,6 +717,13 @@ msgid ""
 "Lists are :term:`mutable`, and their elements are usually homogeneous and"
 " are accessed by iterating over the list."
 msgstr ""
+"على الرغم من التشابه بين الصفوف والقوائم، فإننا نستخدمهما عادةً لأغراض "
+"مختلفة. فالصفوف :term:`محمية من التغيير <immutable>`، وغالبًا ما تجمع قيمًا "
+"من أنواع مختلفة. وللوصول إلى هذه القيم، يمكنك فكّ الحزمة كما سنرى بعد قليل، "
+"أو استخدام الفهارس، أو حتى أسماء السمات إذا كنت تستخدم :func:`الصفوف "
+"المُسمّاة <collections.namedtuple>`. أما القوائم فهي :term:`قابلة للتغيير "
+"<mutable>`، وغالبًا ما تكون عناصرها من نوع واحد ونصل إليها بالمرور على "
+"القائمة."
 
 #: ../../tutorial/datastructures.rst:454
 msgid ""
@@ -634,6 +734,10 @@ msgid ""
 "enclose a single value in parentheses). Ugly, but effective.  For "
 "example::"
 msgstr ""
+"كيف تنشئ صفًّا فارغًا أو صفًّا من عنصر واحد؟ للصفّ الفارغ، اكتب قوسين "
+"هلاليين من دون أن تضع شيئًا بينهما. وللصفّ ذي العنصر الواحد، اكتب القيمة "
+"وأتبعها بفاصلة. لن يكفي وضع القيمة وحدها بين قوسين. قد تبدو هذه الصيغة "
+"غريبة، لكنها تفي بالغرض. مثلًا::"
 
 #: ../../tutorial/datastructures.rst:460
 msgid ""
@@ -653,6 +757,9 @@ msgid ""
 "packing*: the values ``12345``, ``54321`` and ``'hello!'`` are packed "
 "together in a tuple. The reverse operation is also possible::"
 msgstr ""
+"في العبارة ``t = 12345, 54321, 'hello!'`` جمعنا القيم ``12345`` و ``54321`` "
+"و ``'hello!'`` في صفّ واحد. نسمّي هذه العملية *حزم القيم في صفّ*. ويمكننا "
+"أيضًا إجراء العملية العكسية::"
 
 #: ../../tutorial/datastructures.rst:473
 msgid ">>> x, y, z = t"
@@ -666,10 +773,14 @@ msgid ""
 "are elements in the sequence.  Note that multiple assignment is really "
 "just a combination of tuple packing and sequence unpacking."
 msgstr ""
+"نسمّي هذه العملية *فكّ حزمة التسلسل*. يمكنك وضع أيّ تسلسل على يمين علامة "
+"المساواة، على أن تكتب في هذه الصيغة متغيّرًا على اليسار لكل عنصر في التسلسل."
+" وهكذا يجمع الإسناد المتعدّد بين عمليتين، حزم القيم في صفّ ثم فكّ حزمة "
+"التسلسل."
 
 #: ../../tutorial/datastructures.rst:485
 msgid "Sets"
-msgstr ""
+msgstr "المجموعات"
 
 #: ../../tutorial/datastructures.rst:487
 msgid ""
@@ -679,6 +790,10 @@ msgid ""
 "support mathematical operations like union, intersection, difference, and"
 " symmetric difference."
 msgstr ""
+"توفّر بايثون نوعًا خاصًا لتمثيل :ref:`المجموعات <types-set>`. تضمّ المجموعة "
+"عناصر لا تتكرّر ولا تتّبع ترتيبًا محدّدًا. ومن الشائع استخدام المجموعات "
+"لاختبار انتماء عنصر إلى مجموعة أو للتخلّص من التكرار. ويمكنك إجراء عمليات "
+"رياضية عليها، مثل الاتحاد والتقاطع والفرق والفرق المتماثل."
 
 #: ../../tutorial/datastructures.rst:493
 #, python-brace-format
@@ -688,16 +803,21 @@ msgid ""
 "latter creates an empty dictionary, a data structure that we discuss in "
 "the next section."
 msgstr ""
+"لإنشاء مجموعة، ضع عناصرها بين قوسين معقوفين أو استخدم الدالة :func:`set`. "
+"ولإنشاء مجموعة فارغة، اكتب ``set()``، لأن ``{}`` تُنشئ قاموسًا فارغًا. "
+"وسنتعرّف إلى القواميس في القسم التالي."
 
 #: ../../tutorial/datastructures.rst:497
 msgid ""
 "Because sets are unordered, iterating over them or printing them can "
 "produce the elements in a different order than you expect."
 msgstr ""
+"لا تتوقّع أن تظهر عناصر المجموعة بترتيب معيّن حين تطبعها أو تمرّ عليها، "
+"فالمجموعات غير مرتّبة."
 
 #: ../../tutorial/datastructures.rst:500
 msgid "Here is a brief demonstration::"
-msgstr ""
+msgstr "إليك مثالًا موجزًا::"
 
 #: ../../tutorial/datastructures.rst:502
 #, python-brace-format
@@ -733,6 +853,8 @@ msgid ""
 "comprehensions are also supported, including comprehensions with "
 "unpacking::"
 msgstr ""
+"وللمجموعات تعبيرات بناء تشبه :ref:`تعبيرات بناء القوائم <tut-listcomps>`. "
+"ويمكنك فكّ الحزم فيها أيضًا::"
 
 #: ../../tutorial/datastructures.rst:528
 #, python-brace-format
@@ -748,7 +870,7 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:540
 msgid "Dictionaries"
-msgstr ""
+msgstr "القواميس"
 
 #: ../../tutorial/datastructures.rst:542
 msgid ""
@@ -764,6 +886,16 @@ msgid ""
 "assignments, slice assignments, or methods like :meth:`~list.append` and "
 ":meth:`~list.extend`."
 msgstr ""
+"*القاموس* نوع آخر من أنواع البيانات المفيدة في بايثون (انظر "
+":ref:`typesmapping`). وقد تجد في لغات أخرى تسميات مثل «الذاكرة الترابطية» أو"
+" «المصفوفة الترابطية». في التسلسل، تستخدم فهرسًا عدديًا للوصول إلى عنصر. أما"
+" في القاموس، فتستخدم *مفتاحًا*. ويمكن أن يكون المفتاح من أيّ نوع محمي من "
+"التغيير. فالأعداد والسلاسل النصية تصلح دائمًا لهذا الغرض. ويمكنك استخدام صفّ"
+" كمفتاح إذا كانت عناصره أعدادًا أو سلاسل نصية أو صفوفًا تستوفي الشرط نفسه. "
+"أما إذا احتوى الصفّ على كائن قابل للتغيير، سواء مباشرةً أو داخل صفّ آخر، فلن"
+" يصلح مفتاحًا. ولا يمكنك استخدام قائمة كمفتاح لأنك تستطيع تعديل القائمة "
+"نفسها بإسناد قيم إلى عناصرها أو شرائحها، أو باستخدام دوال أعضاء مثل "
+":meth:`~list.append` و :meth:`~list.extend`."
 
 #: ../../tutorial/datastructures.rst:553
 #, python-brace-format
@@ -774,6 +906,11 @@ msgid ""
 "list of key:value pairs within the braces adds initial key:value pairs to"
 " the dictionary; this is also the way dictionaries are written on output."
 msgstr ""
+"تصوّر القاموس مجموعة من الأزواج، يتكوّن كلّ منها من *مفتاح وقيمة*. ولا يجوز "
+"أن يتكرّر المفتاح في القاموس الواحد. لإنشاء قاموس فارغ، اكتب ``{}``. وإذا "
+"أردت أن تبدأ بقاموس فيه بعض البيانات، فاكتب بين القوسين كل مفتاح ثم قيمته، "
+"وضع بينهما نقطتين رأسيتين، وافصل بين الأزواج بفواصل. وبهذه الصورة يعرض "
+"المفسّر القاموس أيضًا."
 
 #: ../../tutorial/datastructures.rst:559
 msgid ""
@@ -782,6 +919,9 @@ msgid ""
 "key:value pair with ``del``. If you store using a key that is already in "
 "use, the old value associated with that key is forgotten."
 msgstr ""
+"للقاموس عمليتان أساسيتان هما تخزين قيمة وربطها بمفتاح، واسترجاع تلك القيمة "
+"باستخدام مفتاحها. ويمكنك حذف المفتاح وقيمته معًا باستخدام ``del``. وإذا "
+"خزّنت قيمة جديدة بمفتاح موجود، حلّت محلّ القيمة السابقة."
 
 #: ../../tutorial/datastructures.rst:564
 msgid ""
@@ -791,6 +931,10 @@ msgid ""
 "instead, which returns ``None`` (or a specified default value) if the key"
 " is not in the dictionary."
 msgstr ""
+"إذا كتبت ``d[key]`` ولم يكن المفتاح موجودًا، أطلقت بايثون الاستثناء "
+":exc:`KeyError`. وحين لا تكون متأكدًا من وجود المفتاح، يمكنك تجنّب هذا الخطأ"
+" باستخدام دالة العضو :meth:`~dict.get`. فإذا لم تجد المفتاح، أرجعت ``None`` "
+"أو القيمة الافتراضية التي تحدّدها."
 
 #: ../../tutorial/datastructures.rst:569
 msgid ""
@@ -799,10 +943,13 @@ msgid ""
 "use ``sorted(d)`` instead). To check whether a single key is in the "
 "dictionary, use the :keyword:`in` keyword."
 msgstr ""
+"للحصول على قائمة بمفاتيح القاموس بحسب ترتيب إدراجها، اكتب ``list(d)``. وإذا "
+"أردت فرز المفاتيح، فاكتب ``sorted(d)``. وللتحقّق من وجود مفتاح بعينه، استخدم"
+" الكلمة المحجوزة :keyword:`in`."
 
 #: ../../tutorial/datastructures.rst:574
 msgid "Here is a small example using a dictionary::"
-msgstr ""
+msgstr "إليك مثالًا بسيطًا على استخدام قاموس::"
 
 #: ../../tutorial/datastructures.rst:576
 #, python-brace-format
@@ -838,6 +985,8 @@ msgid ""
 "The :func:`dict` constructor builds dictionaries directly from sequences "
 "of key-value pairs::"
 msgstr ""
+"يمكنك تمرير تسلسل من أزواج المفاتيح والقيم إلى الباني :func:`dict` لإنشاء "
+"قاموس مباشرةً::"
 
 #: ../../tutorial/datastructures.rst:604
 #, python-brace-format
@@ -851,6 +1000,8 @@ msgid ""
 "In addition, dict comprehensions can be used to create dictionaries from "
 "arbitrary key and value expressions::"
 msgstr ""
+"وفي تعبيرات بناء القواميس، يمكنك اختيار تعبير لحساب المفتاح وآخر لحساب "
+"القيمة::"
 
 #: ../../tutorial/datastructures.rst:610
 #, python-brace-format
@@ -863,7 +1014,7 @@ msgstr ""
 msgid ""
 "And dictionary unpacking (via ``**``) can be used to merge multiple "
 "dictionaries::"
-msgstr ""
+msgstr "ولدمج عدّة قواميس، فكّ حزمها باستخدام ``**``::"
 
 #: ../../tutorial/datastructures.rst:616
 #, python-brace-format
@@ -883,6 +1034,8 @@ msgid ""
 "When the keys are simple strings, it is sometimes easier to specify pairs"
 " using keyword arguments::"
 msgstr ""
+"إذا كانت المفاتيح سلاسل نصية بسيطة، فقد يسهل عليك كتابة كل زوج في صورة وسيطة"
+" مُسمّاة::"
 
 #: ../../tutorial/datastructures.rst:628
 #, python-brace-format
@@ -893,13 +1046,15 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:635
 msgid "Looping Techniques"
-msgstr ""
+msgstr "أساليب التكرار"
 
 #: ../../tutorial/datastructures.rst:637
 msgid ""
 "When looping through dictionaries, the key and corresponding value can be"
 " retrieved at the same time using the :meth:`~dict.items` method. ::"
 msgstr ""
+"عند المرور على عناصر القاموس، استخدم دالة العضو :meth:`~dict.items` للحصول "
+"على كل مفتاح وقيمته معًا::"
 
 #: ../../tutorial/datastructures.rst:640
 #, python-brace-format
@@ -918,6 +1073,8 @@ msgid ""
 "value can be retrieved at the same time using the :func:`enumerate` "
 "function. ::"
 msgstr ""
+"وإذا أردت معرفة فهرس كل عنصر وقيمته أثناء المرور على تسلسل، فاستخدم الدالة "
+":func:`enumerate`::"
 
 #: ../../tutorial/datastructures.rst:650
 msgid ""
@@ -934,6 +1091,8 @@ msgid ""
 "To loop over two or more sequences at the same time, the entries can be "
 "paired with the :func:`zip` function. ::"
 msgstr ""
+"للمرور على تسلسلين أو أكثر معًا، استخدم الدالة :func:`zip` لجمع العناصر "
+"المتقابلة::"
 
 #: ../../tutorial/datastructures.rst:660
 #, python-brace-format
@@ -953,6 +1112,8 @@ msgid ""
 "To loop over a sequence in reverse, first specify the sequence in a "
 "forward direction and then call the :func:`reversed` function. ::"
 msgstr ""
+"للمرور على عناصر تسلسل من آخره إلى أوله، اكتب التسلسل بترتيبه المعتاد، ثم "
+"مرّره إلى الدالة :func:`reversed`::"
 
 #: ../../tutorial/datastructures.rst:672
 msgid ""
@@ -971,6 +1132,8 @@ msgid ""
 "To loop over a sequence in sorted order, use the :func:`sorted` function "
 "which returns a new sorted list while leaving the source unaltered. ::"
 msgstr ""
+"إذا أردت المرور على العناصر بعد فرزها، فاستخدم الدالة :func:`sorted`. فهي "
+"تُرجع قائمة جديدة مرتّبة وتترك التسلسل الأصلي على حاله::"
 
 #: ../../tutorial/datastructures.rst:684
 msgid ""
@@ -993,6 +1156,9 @@ msgid ""
 "idiomatic way to loop over unique elements of the sequence in sorted "
 "order. ::"
 msgstr ""
+"مرّر التسلسل إلى الدالة :func:`set` لتحصل على مجموعة تضمّ كل عنصر مرة واحدة،"
+" من دون تغيير التسلسل الأصلي. ومن الشائع في بايثون الجمع بين :func:`sorted` "
+"و :func:`set` للمرور على العناصر بترتيب الفرز من دون تكرار::"
 
 #: ../../tutorial/datastructures.rst:699
 msgid ""
@@ -1011,6 +1177,8 @@ msgid ""
 "It is sometimes tempting to change a list while you are looping over it; "
 "however, it is often simpler and safer to create a new list instead. ::"
 msgstr ""
+"قد تميل أحيانًا إلى تعديل القائمة وأنت تمرّ على عناصرها. وغالبًا ما يكون "
+"إنشاء قائمة جديدة أبسط وأكثر أمانًا::"
 
 #: ../../tutorial/datastructures.rst:711
 msgid ""
@@ -1028,13 +1196,15 @@ msgstr ""
 
 #: ../../tutorial/datastructures.rst:725
 msgid "More on Conditions"
-msgstr ""
+msgstr "المزيد عن الشروط"
 
 #: ../../tutorial/datastructures.rst:727
 msgid ""
 "The conditions used in ``while`` and ``if`` statements can contain any "
 "operators, not just comparisons."
 msgstr ""
+"يمكنك استخدام أيّ عامل في شروط العبارتين ``while`` و ``if``، فلا تقتصر "
+"الشروط على المقارنات."
 
 #: ../../tutorial/datastructures.rst:731
 msgid ""
@@ -1044,12 +1214,18 @@ msgid ""
 "object.  All comparison operators have the same priority, which is lower "
 "than that of all numerical operators."
 msgstr ""
+"يختبر العاملان ``in`` و ``not in`` انتماء قيمة إلى حاوية، أي هل تحتوي "
+"الحاوية على هذه القيمة أم لا. أما العاملان ``is`` و ``is not`` فيختبران ما "
+"إذا كان الطرفان يشيران إلى الكائن نفسه. ولجميع عوامل المقارنة الأولوية "
+"نفسها، وهي أدنى من أولوية أيّ عامل حسابي."
 
 #: ../../tutorial/datastructures.rst:737
 msgid ""
 "Comparisons can be chained.  For example, ``a < b == c`` tests whether "
 "``a`` is less than ``b`` and moreover ``b`` equals ``c``."
 msgstr ""
+"يمكنك ربط عدّة مقارنات في تعبير واحد. فمثلًا، يتحقّق الشرط ``a < b == c`` "
+"إذا كانت ``a`` أصغر من ``b`` وكانت ``b`` تساوي ``c`` في الوقت نفسه."
 
 #: ../../tutorial/datastructures.rst:740
 msgid ""
@@ -1061,6 +1237,11 @@ msgid ""
 "``(A and (not B)) or C``. As always, parentheses can be used to express "
 "the desired composition."
 msgstr ""
+"استخدم العاملين المنطقيين ``and`` و ``or`` للجمع بين المقارنات، والعامل "
+"``not`` لنفي نتيجة مقارنة أو أيّ تعبير منطقي آخر. ولعوامل المقارنة أولوية "
+"على هذه العوامل الثلاثة. أما فيما بينها، فتأتي ``not`` أولًا و ``or`` "
+"أخيرًا. لذلك يكافئ التعبير ``A and not B or C`` التعبير ``(A and (not B)) or"
+" C``. ويمكنك كالعادة استخدام الأقواس لتحديد الترتيب الذي تريده."
 
 #: ../../tutorial/datastructures.rst:747
 msgid ""
@@ -1072,12 +1253,18 @@ msgid ""
 " Boolean, the return value of a short-circuit operator is the last "
 "evaluated argument."
 msgstr ""
+"يعتمد العاملان المنطقيان ``and`` و ``or`` على *التقييم المختصر*. تبدأ بايثون"
+" بتقييم المعمولات من اليسار إلى اليمين وتتوقّف فور اتّضاح النتيجة. لنفترض "
+"مثلًا أن قيمتَي ``A`` و ``C`` صادقتان وأن قيمة ``B`` كاذبة. عند تقييم ``A "
+"and B and C`` لن تصل بايثون إلى تقييم ``C``. وإذا استخدمت النتيجة خارج سياق "
+"الاختبار المنطقي، فستحصل على قيمة آخر تعبير جرى تقييمه."
 
 #: ../../tutorial/datastructures.rst:754
 msgid ""
 "It is possible to assign the result of a comparison or other Boolean "
 "expression to a variable.  For example, ::"
 msgstr ""
+"يمكنك أن تُسنِد نتيجة مقارنة أو أيّ تعبير منطقي آخر إلى متغيّر. مثلًا::"
 
 #: ../../tutorial/datastructures.rst:757
 msgid ""
@@ -1095,10 +1282,14 @@ msgid ""
 "problems encountered in C programs: typing ``=`` in an expression when "
 "``==`` was intended."
 msgstr ""
+"في بايثون، إذا أردت إسناد قيمة إلى متغيّر داخل تعبير، فعليك أن تستخدم صراحةً"
+" :ref:`عامل الإسناد داخل التعبيرات <why-can-t-i-use-an-assignment-in-an-"
+"expression>` ``:=``. وبهذا تتجنّب خطأً شائعًا في برامج C، وهو كتابة ``=`` "
+"سهوًا حين تقصد كتابة ``==``."
 
 #: ../../tutorial/datastructures.rst:772
 msgid "Comparing Sequences and Other Types"
-msgstr ""
+msgstr "مقارنة التسلسلات والأنواع الأخرى"
 
 #: ../../tutorial/datastructures.rst:773
 msgid ""
@@ -1115,6 +1306,15 @@ msgid ""
 " Unicode code point number to order individual characters. Some examples "
 "of comparisons between sequences of the same type::"
 msgstr ""
+"يمكنك عادةً مقارنة تسلسلين من النوع نفسه. وتتّبع بايثون في ذلك *الترتيب "
+"المعجمي*. تبدأ بمقارنة العنصر الأول في كلّ منهما. فإذا اختلف العنصران، حُسمت"
+" النتيجة. وإذا تساويا، انتقلت إلى العنصرين التاليين، وهكذا حتى تنفد عناصر "
+"أحد التسلسلين. وإذا كان العنصران نفسيهما تسلسلين من النوع نفسه، قارنت بايثون"
+" عناصرهما بالطريقة ذاتها. يتساوى التسلسلان إذا تساويا في الطول وتساوى كلّ "
+"عنصر مع نظيره. وإذا نفدت عناصر أحد التسلسلين أولًا وتساوت جميع العناصر "
+"المتقابلة، كان التسلسل الأقصر هو الأصغر. وفي السلاسل النصية، يتحدّد ترتيب كل"
+" محرف برقم نقطة ترميزه في يونيكود. إليك بعض الأمثلة على مقارنة تسلسلات من "
+"النوع نفسه::"
 
 #: ../../tutorial/datastructures.rst:785
 msgid ""
@@ -1136,16 +1336,23 @@ msgid ""
 "arbitrary ordering, the interpreter will raise a :exc:`TypeError` "
 "exception."
 msgstr ""
+"يمكنك استخدام ``<`` أو ``>`` لمقارنة كائنين من نوعين مختلفين متى توفّرت لهما"
+" دوال الأعضاء المناسبة للمقارنة. فالأعداد مثلًا تُقارَن بحسب قيمها وإن "
+"اختلفت أنواعها، لذا يساوي العدد 0 العدد 0.0. وإذا تعذّرت المقارنة، أطلقت "
+"بايثون الاستثناء :exc:`TypeError` بدلًا من فرض ترتيب اعتباطي."
 
 #: ../../tutorial/datastructures.rst:801
 msgid "Footnotes"
-msgstr ""
+msgstr "الحواشي"
 
 #: ../../tutorial/datastructures.rst:802
 msgid ""
 "Other languages may return the mutated object, which allows method "
 "chaining, such as ``d->insert(\"a\")->remove(\"b\")->sort();``."
 msgstr ""
+"في بعض اللغات، تُرجع دالة العضو الكائن نفسه بعد تعديله. وهذا يتيح لك استدعاء"
+" دالة عضو تلو الأخرى في تعبير واحد، مثل "
+"``d->insert(\"a\")->remove(\"b\")->sort();``."
 
 #~ msgid ""
 #~ "Calling ``d.keys()`` will return a "
